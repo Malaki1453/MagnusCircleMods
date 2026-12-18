@@ -3,10 +3,10 @@
     {
       "id": "Malaki-MagusCircleMultiplayer",
       "name": "MagusCircleMultiplayer",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "author": "Malaki",
-      "description": "Co-op for The Magus Circle. Shared enemies, local mana, lives, and spells, Steam or LAN, and a circled-plus revive.",
-      "file": "mods/Malaki-MagusCircleMultiplayer-1.0.0.zip"
+      "description": "Co-op for The Magus Circle. Shared enemies, local mana, lives, and spells, Steam or LAN, a triangle-and-circle revive, a",
+      "file": "mods/Malaki-MagusCircleMultiplayer-1.0.2.zip"
     }
   ]
 }
