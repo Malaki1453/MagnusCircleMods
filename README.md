@@ -16,7 +16,7 @@ You can also accept it in the app: sign in, open Submissions, and choose Accept.
 
 ## Sign-in
 
-Upload uses GitHub’s device flow. The client id lives in `oauth.json`. Leave `clientId` empty until an OAuth app exists. Do not commit a client secret.
+Upload uses GitHub’s device flow. The client id lives in `oauth.json`. Do not commit a client secret.
 
 To turn sign-in on:
 
