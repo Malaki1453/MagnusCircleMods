@@ -1,6 +1,6 @@
 # Magnus Circle mod catalog
 
-This repository is the shared list for [The Magnus Circle Mod Loader](https://github.com/Malaki1453/the-magnus-circle-mod-loader).
+This repository is the shared list for [TheMagnusCircleModLoader](https://github.com/Malaki1453/TheMagnusCircleModLoader).
 
 `catalog.json` is what search reads. `mods/` holds the zip files. A mod is not in search until its pull request is merged into `main`.
 
